@@ -1,0 +1,1 @@
+var e=new URL(`case02-gnome-bench-CUI6c3q9.png`,import.meta.url).href;export{e as default};

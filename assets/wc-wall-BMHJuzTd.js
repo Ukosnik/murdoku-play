@@ -1,0 +1,1 @@
+var e=new URL(`wc-wall-hMxT8TBb.png`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`A3-toilet-QC50CEjm.png`,import.meta.url).href;export{e as default};

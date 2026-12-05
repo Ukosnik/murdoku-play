@@ -1,0 +1,1 @@
+var e=new URL(`vestibule-corner-DToWekrL.png`,import.meta.url).href;export{e as default};

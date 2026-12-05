@@ -1,0 +1,1 @@
+var e=new URL(`E2-table-CYTqyGDA.png`,import.meta.url).href;export{e as default};

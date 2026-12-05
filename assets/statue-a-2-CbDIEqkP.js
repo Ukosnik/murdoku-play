@@ -1,0 +1,1 @@
+var e=new URL(`statue-a-2-BeA-HQJ4.webp`,import.meta.url).href;export{e as default};

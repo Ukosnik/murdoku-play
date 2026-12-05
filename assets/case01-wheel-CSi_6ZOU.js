@@ -1,0 +1,1 @@
+var e=new URL(`case01-wheel-jdk_xB4d.png`,import.meta.url).href;export{e as default};

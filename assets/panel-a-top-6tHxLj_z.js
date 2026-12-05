@@ -1,0 +1,1 @@
+var e=new URL(`panel-a-top-B8LNIPTC.png`,import.meta.url).href;export{e as default};

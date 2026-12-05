@@ -1,0 +1,1 @@
+var e=new URL(`case02-windows-BvG4JeV1.png`,import.meta.url).href;export{e as default};

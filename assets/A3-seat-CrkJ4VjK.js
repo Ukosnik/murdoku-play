@@ -1,0 +1,1 @@
+var e=new URL(`A3-seat-vmpgT4dX.png`,import.meta.url).href;export{e as default};

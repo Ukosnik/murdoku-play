@@ -1,0 +1,1 @@
+var e=new URL(`tambour-Dmef0Jbn.png`,import.meta.url).href;export{e as default};

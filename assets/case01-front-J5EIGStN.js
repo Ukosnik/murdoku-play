@@ -1,0 +1,1 @@
+var e=new URL(`case01-front-DCp7Wg85.png`,import.meta.url).href;export{e as default};

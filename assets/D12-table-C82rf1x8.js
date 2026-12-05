@@ -1,0 +1,1 @@
+var e=new URL(`D12-table-DKPm-30x.png`,import.meta.url).href;export{e as default};

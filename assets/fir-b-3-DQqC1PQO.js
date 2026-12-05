@@ -1,0 +1,1 @@
+var e=new URL(`fir-b-3-BrosyCH0.webp`,import.meta.url).href;export{e as default};

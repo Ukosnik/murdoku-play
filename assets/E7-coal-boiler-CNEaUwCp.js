@@ -1,0 +1,1 @@
+var e=new URL(`E7-coal-boiler-B_DZsxLR.png`,import.meta.url).href;export{e as default};

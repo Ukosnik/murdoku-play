@@ -1,0 +1,1 @@
+var e=new URL(`A6-chair-CgDV_vS1.png`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`F1-glass-table-BSW6L5nf.png`,import.meta.url).href;export{e as default};

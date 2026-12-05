@@ -1,0 +1,1 @@
+var e=new URL(`F4-heating-regulator-DIGXjG3M.png`,import.meta.url).href;export{e as default};

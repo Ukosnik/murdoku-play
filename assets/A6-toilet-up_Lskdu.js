@@ -1,0 +1,1 @@
+var e=new URL(`A6-toilet-BuiJc6cE.png`,import.meta.url).href;export{e as default};

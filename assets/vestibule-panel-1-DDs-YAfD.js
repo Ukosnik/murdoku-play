@@ -1,0 +1,1 @@
+var e=new URL(`vestibule-panel-1-CpxSq3cP.png`,import.meta.url).href;export{e as default};

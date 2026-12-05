@@ -1,0 +1,1 @@
+var e=new URL(`F2-chair-C6kk1z8M.png`,import.meta.url).href;export{e as default};

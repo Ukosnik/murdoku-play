@@ -1,0 +1,1 @@
+var e=new URL(`B6-crate-blue-paw-CzmuYAGi.png`,import.meta.url).href;export{e as default};

@@ -1,0 +1,1 @@
+var e=new URL(`gnome-sit-eEB_Onjc.png`,import.meta.url).href;export{e as default};

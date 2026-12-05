@@ -1,0 +1,1 @@
+var e=new URL(`B-divider-2-ddHvwm77.png`,import.meta.url).href;export{e as default};
